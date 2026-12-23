@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">New Prakash Mobile</string>
+    <string name="shop_display_name">NEW PRAKASH MOBILE</string>
+    <string name="shop_address">Siwan, Bihar</string>
+    <string name="shop_whatsapp_number">7070570501</string>
+    <string name="shop_tagline">Authentic 5G Smartphones • Free Earbuds Offers</string>
+
+    <string name="nav_store">Store</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_contact">Contact</string>
+    <string name="nav_admin">Admin</string>
+
+    <string name="search_placeholder">Search Vivo, iPhone, Samsung…</string>
+    <string name="free_earbuds_badge">FREE EARBUDS</string>
+    <string name="free_delivery_label">Free Home Delivery</string>
+    <string name="free_delivery_siwan">Free Home Delivery in Siwan</string>
+    <string name="whatsapp_order">WhatsApp Order</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="added_to_cart">Added to Cart</string>
+    <string name="in_stock">In Stock</string>
+    <string name="out_of_stock">Out of Stock</string>
+
+    <string name="empty_cart_title">Your cart is empty</string>
+    <string name="empty_cart_subtitle">Browse our latest smartphones with free earbuds offers and free home delivery in Siwan.</string>
+    <string name="browse_phones">Browse Phones</string>
+
+    <string name="admin_panel_title">Admin Panel</string>
+    <string name="admin_unlock_hint">Enter your 4-digit shop PIN to manage products, update prices, and toggle offers. Default PIN: 1234</string>
+    <string name="admin_add_product">Add Phone</string>
+    <string name="admin_edit_product">Edit Phone</string>
+    <string name="admin_delete_title">Delete Product?</string>
+    <string name="admin_delete_message">This phone will be permanently removed from the store catalog.</string>
+
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_search">Search mobiles</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_cart">Open shopping cart</string>
+    <string name="cd_add_to_cart">Add to cart</string>
+    <string name="cd_remove_item">Remove item</string>
+    <string name="cd_increase_qty">Increase quantity</string>
+    <string name="cd_decrease_qty">Decrease quantity</string>
+    <string name="cd_hero_banner">New Prakash Mobile hero banner showcasing smartphone and free wireless earbuds</string>
+    <string name="cd_whatsapp_logo">WhatsApp order</string>
+    <string name="cd_pick_photo">Choose phone photo from gallery</string>
+    <string name="cd_lock_admin">Lock admin panel</string>
+    <string name="cd_change_pin">Change admin PIN</string>
+    <string name="cd_edit_product">Edit product</string>
+    <string name="cd_update_price">Update price</string>
+    <string name="cd_delete_product">Delete product</string>
+</resources>

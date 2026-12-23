@@ -1,0 +1,6 @@
+{
+  "name": "New Prakash Mobile",
+  "description": "Mobile shopping app for New Prakash Mobile, Siwan, Bihar featuring smartphones, free earbuds offers, free home delivery, WhatsApp ordering, shopping cart, and admin inventory management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
